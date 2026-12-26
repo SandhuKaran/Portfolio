@@ -16,7 +16,7 @@ export default function Landmark({
   url,
   size = 4,
   spin = 0.15,
-  /** Radians to swing back and forth instead of spinning — for one-sided models. */
+  /** Radians to swing back and forth instead of spinning, for one-sided models. */
   sway = 0,
   bob = 0.12,
   tilt = [0, 0, 0],
@@ -30,7 +30,7 @@ export default function Landmark({
   const stripKey = strip?.join(",");
 
   const fit = useMemo(() => {
-    // Drop unwanted nodes before measuring — a stray helper curve with a scale
+    // Drop unwanted nodes before measuring; a stray helper curve with a scale
     // of 500 would otherwise dominate the bounds and shrink the model to dust.
     if (strip?.length) {
       const doomed = [];

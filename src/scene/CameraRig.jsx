@@ -70,7 +70,7 @@ export default function CameraRig({ mobile, reducedMotion, parallax }) {
     camera.lookAt(scratch.look);
 
     if (!reducedMotion) {
-      // Bank into the turns — the path weaves side to side, so rolling with
+      // Bank into the turns; the path weaves side to side, so rolling with
       // the tangent reads as flying rather than sliding.
       curves.pos.getTangent(u, scratch.tan);
       camera.rotateZ(-scratch.tan.x * 0.2);

@@ -54,7 +54,7 @@
 
 @layer components {
   /* Frosted content card. Kept translucent so the flight stays visible behind
-     the text — the scene is the point. */
+     the text; the scene is the point. */
   .panel {
     pointer-events: auto;
     border-radius: 1.25rem;

@@ -1,12 +1,12 @@
 import { profile } from "../data/content";
 
-// CC-BY assets carried over from the first version of this site — the licence
+// CC-BY assets carried over from the first version of this site; the licence
 // requires the credit, so it lives in the page rather than only in the source.
 const CREDITS = [
-  { label: "Planet — Quaternius", href: "https://poly.pizza/m/9g1aIbfR9Y" },
-  { label: "Earth — Poly by Google", href: "https://poly.pizza/m/88CP80Kgb-u" },
-  { label: "Suitcase — Don Carson", href: "https://poly.pizza/m/023W-XcCmir" },
-  { label: "Houseplant — jeremy", href: "https://poly.pizza/m/e9oRt-Ct6js" },
+  { label: "Planet by Quaternius", href: "https://poly.pizza/m/9g1aIbfR9Y" },
+  { label: "Earth by Poly / Google", href: "https://poly.pizza/m/88CP80Kgb-u" },
+  { label: "Suitcase by Don Carson", href: "https://poly.pizza/m/023W-XcCmir" },
+  { label: "Houseplant by jeremy", href: "https://poly.pizza/m/e9oRt-Ct6js" },
 ];
 
 export default function Footer() {

@@ -5,7 +5,7 @@ import { stations } from "../data/stations";
  * Bridge between DOM scrolling and the 3D camera.
  *
  * `journey` is a plain mutable object read once per animation frame by the
- * camera rig. Scrolling never re-renders React — only the active-station index
+ * camera rig. Scrolling never re-renders React; only the active-station index
  * (used to highlight the nav) is published through a subscription.
  */
 export const journey = {

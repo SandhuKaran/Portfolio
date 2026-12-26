@@ -24,7 +24,7 @@ import {
  *  · a normal scrolling HTML document on top of it
  *
  * Keeping the copy in the DOM is what makes the site responsive, selectable,
- * indexable and readable by screen readers — the 3D is scenery, not content.
+ * indexable and readable by screen readers; the 3D is scenery, not content.
  * The overlay is pointer-transparent by default so the scene stays grabbable
  * everywhere except behind the text panels themselves.
  */
@@ -49,7 +49,7 @@ export default function App() {
           }}
           // `far` deliberately sits just past where the scene fog goes opaque
           // (see Scene.jsx). Anything beyond is fully fogged, and on a
-          // transparent canvas a fully-fogged object isn't invisible — it's a
+          // transparent canvas a fully-fogged object isn't invisible; it's a
           // flat grey silhouette pasted over the page gradient. Clipping it
           // instead removes the smudge and skips the draw call.
           camera={{ position: [0, 0.4, 9.5], fov: 38, near: 0.5, far: 105 }}

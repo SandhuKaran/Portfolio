@@ -13,7 +13,7 @@ export default function Loader() {
     return () => clearTimeout(t);
   }, [active, progress]);
 
-  // Never trap someone behind a stalled asset — the site works without the 3D.
+  // Never trap someone behind a stalled asset; the site works without the 3D.
   useEffect(() => {
     const t = setTimeout(() => setDone(true), 12000);
     return () => clearTimeout(t);

@@ -21,11 +21,11 @@ Node 18+. Deploys to Vercel as-is (Vite preset, output `dist`).
 
 Almost everything you'll want to change lives in two files.
 
-**`src/data/content.js`** — every word on the page. Bio, jobs, projects,
+**`src/data/content.js`** holds every word on the page. Bio, jobs, projects,
 skills, education, links. Add an entry to `experience` or `projects` and it
 renders itself; no component changes needed.
 
-**`src/data/stations.js`** — the flight path. Each entry is simultaneously a
+**`src/data/stations.js`** is the flight path. Each entry is simultaneously a
 scroll section *and* a camera waypoint:
 
 ```js
@@ -43,13 +43,13 @@ scroll section *and* a camera waypoint:
 The camera flies a Catmull-Rom curve fitted through every station's
 `anchor + cam`, aiming at `anchor + look`. Because both are *offsets*, moving a
 landmark drags its framing along with it. Reorder or add stations here and the
-route re-fits itself — just add the matching `<Section>` in `src/App.jsx`.
+route re-fits itself; just add the matching `<Section>` in `src/App.jsx`.
 
 Two things to keep in mind when moving stations:
 
 - Anchors are ~55 units apart. That spacing plus the scene fog (`Scene.jsx`) is
   what stops you seeing every landmark at once from the launch pad. The camera's
-  `far` plane in `App.jsx` is tuned to sit just past where the fog goes opaque —
+  `far` plane in `App.jsx` is tuned to sit just past where the fog goes opaque,
   if you widen the fog, widen `far` to match.
 - The gap between `cam.x` and `anchor.x` is what pushes a landmark off to one
   side, leaving the other side clear for text. On mobile both are centred and
@@ -69,7 +69,7 @@ src/
     Nebula       cheap fbm gas clouds
     Landmark     loads a GLB and normalises it to a given on-screen size
     PhysicsLanyard / StaticLanyard   the draggable badge, and its no-physics stand-in
-  ui/            the HTML layer — Nav, Section, Hero, Sections, Footer
+  ui/            the HTML layer: Nav, Section, Hero, Sections, Footer
 ```
 
 Scroll position never re-renders React. `lib/journey.js` writes to a plain
@@ -78,7 +78,7 @@ index (for nav highlighting) is published through a subscription.
 
 ## Responsiveness and performance
 
-The 3D is scenery — all the words are real DOM, so the site is selectable,
+The 3D is scenery; all the words are real DOM, so the site is selectable,
 zoomable, indexable and screen-reader navigable. The layout and the camera
 framing both switch at 1024px; `useMobileFraming` and the `lg:` classes in
 `Section.jsx` have to stay in lockstep.
@@ -95,4 +95,4 @@ framing both switch at 1024px; `useMobileFraming` and the `lg:` classes in
 
 Some 3D models are CC-BY and are credited in the page footer: Planet by
 Quaternius, Earth by Poly by Google, Suitcase by Don Carson, Houseplant by
-jeremy — all via [Poly Pizza](https://poly.pizza). GitHub icon by IconScout.
+jeremy, all via [Poly Pizza](https://poly.pizza). GitHub icon by IconScout.

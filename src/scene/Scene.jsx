@@ -10,20 +10,20 @@ import StaticLanyard from "./StaticLanyard";
 
 // Rapier compiles to ~1 MB gzipped of inlined wasm. It's the single heaviest
 // thing on the page, so it streams in behind a static badge instead of holding
-// up first paint — and devices flagged low-end never fetch it at all.
+// up first paint, and devices flagged low-end never fetch it at all.
 const PhysicsLanyard = lazy(() => import("./PhysicsLanyard"));
 
 /**
  * How each station's landmark is dressed. `size` is the model's largest
  * dimension in world units (Landmark normalises whatever the GLB ships with),
- * and `offset` pushes it back from the station anchor — that's how the two
+ * and `offset` pushes it back from the station anchor; that's how the two
  * planets end up reading as distant worlds rather than desk ornaments.
  */
 const LANDMARKS = {
   earth: { url: "/models/Earth.glb", size: 11, offset: [2, 0, -12], spin: 0.1, bob: 0 },
   suitcase: { url: "/models/Simple-suitcase.glb", size: 4.4, spin: 0.22, tilt: [0.1, 0, 0.05] },
   telescope: { url: "/models/Telescope.glb", size: 5.2, spin: 0.18, tilt: [0.08, 0, -0.06] },
-  // The iMac is a flat panel — spinning it shows the blank back half the time.
+  // The iMac is a flat panel; spinning it shows the blank back half the time.
   monitor: { url: "/models/Monitor.glb", size: 4.4, sway: 0.6, tilt: [0.05, 0, 0.04] },
   houseplant: { url: "/models/Houseplant.glb", size: 4.4, spin: 0.16, tilt: [0.04, 0, -0.04] },
   planet: { url: "/models/Planet.glb", size: 16, offset: [-2, -2, -16], spin: 0.05, bob: 0 },
@@ -57,7 +57,7 @@ function LinkModel({ url, href, size, strip, ...props }) {
       }}
       {...props}
     >
-      {/* These are one-sided icons — a full spin would show their blank backs,
+      {/* These are one-sided icons; a full spin would show their blank backs,
           so they swing to catch the light instead. */}
       <Landmark url={url} size={size} sway={0.5} bob={0.1} strip={strip} />
     </group>
@@ -107,7 +107,7 @@ export default function Scene({ mobile, reducedMotion, parallax, tier, onGrabCar
       <directionalLight position={[-8, -4, -6]} intensity={1.1} color="#7aa2ff" />
 
       <Suspense fallback={null}>
-        {/* Reflections for the card's clearcoat — baked once, never a background. */}
+        {/* Reflections for the card's clearcoat, baked once, never a background. */}
         <Environment resolution={192} frames={1}>
           <Lightformer
             intensity={2}

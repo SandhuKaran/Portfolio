@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import { registerSection } from "../lib/journey";
 
-// Static maps — Tailwind only generates classes it can see as literal strings.
+// Static maps, because Tailwind only generates classes it can see as literal strings.
 // Breakpoint note: these are `lg:` (1024px), matching `useMobileFraming` in
 // lib/env.js. The camera's mobile framing and the stacked layout have to flip
 // on the same query.

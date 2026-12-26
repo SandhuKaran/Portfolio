@@ -17,7 +17,7 @@ function useMediaQuery(query) {
 /**
  * Stacked-layout viewport: drives the mobile camera framing.
  *
- * Must stay in lockstep with the `lg:` breakpoint used by Section/Hero/Nav —
+ * Must stay in lockstep with the `lg:` breakpoint used by Section/Hero/Nav,
  * if the DOM goes side-by-side while the camera is still centring landmarks
  * over the content, the two layers disagree about where the empty space is.
  */
@@ -25,7 +25,7 @@ export const useMobileFraming = () => useMediaQuery("(max-width: 1023px)");
 
 export const useReducedMotion = () => useMediaQuery("(prefers-reduced-motion: reduce)");
 
-/** Coarse pointer — no hover, so we skip pointer parallax and hover states. */
+/** Coarse pointer: no hover, so we skip pointer parallax and hover states. */
 export const useCoarsePointer = () => useMediaQuery("(pointer: coarse)");
 
 /**
@@ -34,7 +34,7 @@ export const useCoarsePointer = () => useMediaQuery("(pointer: coarse)");
  *
  * Deliberately conservative about calling something low-end: Safari doesn't
  * expose `deviceMemory` and reports a modest core count even on fast iPhones,
- * so the trigger is an explicit signal (save-data, tiny memory, 1–2 cores)
+ * so the trigger is an explicit signal (save-data, tiny memory, 1-2 cores)
  * rather than "looks like a phone".
  */
 export function deviceTier() {

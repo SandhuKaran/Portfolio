@@ -18,7 +18,7 @@ export default function StaticLanyard({ anchor = [3, 4.2, 0], animate = true }) 
   // Mirrors where the simulated rope actually comes to rest: three 1-unit rope
   // segments hanging straight down from the anchor, with the card slung 1.45
   // below the last one. Getting this wrong parks the badge somewhere the
-  // physics version never goes — off the side of the screen, in this case.
+  // physics version never goes, off the side of the screen in this case.
   //
   // Sampled to 32 points through the same chordal curve the simulation feeds
   // the strap. MeshLine derives its texture counters from the point count, so

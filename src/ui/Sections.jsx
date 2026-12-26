@@ -22,7 +22,7 @@ function Heading({ id, title }) {
   return (
     <header className="mb-6">
       <p className="kicker">
-        Station {numberOf(id)} — {stationOf(id)?.label}
+        Station {numberOf(id)} · {stationOf(id)?.label}
       </p>
       <h2 className="mt-2 font-display text-[clamp(1.9rem,5.5vw,2.75rem)] leading-tight font-black tracking-tight text-chalk uppercase">
         {title}
@@ -118,7 +118,7 @@ export function Experience() {
         <ul className="mt-2 space-y-1">
           {earlierExperience.map((job) => (
             <li key={job.role} className="text-xs text-haze/80">
-              {job.role} — <span className="text-haze/60">{job.org}</span>
+              {job.role} · <span className="text-haze/60">{job.org}</span>
             </li>
           ))}
         </ul>

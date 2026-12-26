@@ -5,7 +5,7 @@
  *  Each station is one scroll section AND one waypoint on the camera's route
  *  through space. The camera flies along a Catmull-Rom curve fitted through
  *  every station, so adding/removing/reordering entries here re-routes the
- *  whole journey — nothing else needs to change.
+ *  whole journey, nothing else needs to change.
  *
  *  Per station:
  *    anchor  world position of the station's 3D landmark
@@ -21,7 +21,7 @@
  *  below the anchor, so the landmark floats above the content card instead.
  *
  *  Anchors are ~55 units apart. That spacing plus the scene fog is what stops
- *  you seeing all eight landmarks at once from the launch station — anything
+ *  you seeing all eight landmarks at once from the launch station; anything
  *  more than one stop ahead has faded into the haze.
  * ─────────────────────────────────────────────────────────────────────────────
  */

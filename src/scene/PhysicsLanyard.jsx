@@ -24,7 +24,7 @@ const SEGMENT = {
 /**
  * The draggable badge: four rigid bodies roped together with the card swinging
  * off the end, and a textured meshline redrawn along the resulting curve.
- * Carried over from the original site — it's the bit people actually play with.
+ * Carried over from the original site; it's the bit people actually play with.
  */
 function Rope({ anchor, maxSpeed = 50, minSpeed = 10, onGrab }) {
   const band = useRef();
@@ -70,7 +70,7 @@ function Rope({ anchor, maxSpeed = 50, minSpeed = 10, onGrab }) {
     return () => void (document.body.style.cursor = "auto");
   }, [hovered, dragged]);
 
-  // Hold the card still for a beat, then let go — the drop and bounce is what
+  // Hold the card still for a beat, then let go; the drop and bounce is what
   // tells people it's a physical object worth grabbing.
   useEffect(() => {
     const timer = setTimeout(() => setReleased(true), 1200);
@@ -107,8 +107,8 @@ function Rope({ anchor, maxSpeed = 50, minSpeed = 10, onGrab }) {
 
     // Damp the jitter that appears when the rope is over-extended.
     //
-    // The lerp factor has to be clamped to 1. A single long frame — the lazy
-    // physics chunk landing, a background tab waking up — makes `delta * 50`
+    // The lerp factor has to be clamped to 1. A single long frame, such as the lazy
+    // physics chunk landing, or a background tab waking up, makes `delta * 50`
     // wildly greater than 1, which overshoots instead of interpolating; two of
     // those in a row diverge to Infinity and then NaN, and the strap vanishes.
     [j1, j2].forEach((ref) => {

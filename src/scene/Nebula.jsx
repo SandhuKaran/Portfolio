@@ -21,7 +21,7 @@ const fragmentShader = /* glsl */ `
   varying vec2  vUv;
   varying float vDepth;
 
-  // Cheap layered value noise — plenty for a soft gas cloud, and it keeps the
+  // Cheap layered value noise, plenty for a soft gas cloud, and it keeps the
   // whole effect to a handful of instructions on mobile GPUs.
   float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 
